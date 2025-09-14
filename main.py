@@ -416,7 +416,7 @@ class PredictionEngine:
             return {
                 "status": PredictionStatus.SUCCESS.value,
                 "prediction": {
-                    "amount": round(prediction, 2),
+                    "amount": float(round(prediction, 2)),
                     "formatted": f"₹{prediction:,.2f}",
                     "currency": "INR"
                 },

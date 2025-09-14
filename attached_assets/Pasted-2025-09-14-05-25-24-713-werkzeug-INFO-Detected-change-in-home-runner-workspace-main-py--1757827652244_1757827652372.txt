@@ -1,0 +1,90 @@
+2025-09-14 05:25:24,713 - werkzeug - INFO -  * Detected change in '/home/runner/workspace/main.py', reloading
+2025-09-14 05:25:26,394 - werkzeug - INFO -  * Restarting with stat
+2025-09-14 05:25:30,006 - __main__ - INFO - 🔄 Loading model artifacts...
+2025-09-14 05:25:31,017 - __main__ - INFO - ✅ Model artifacts loaded from files
+2025-09-14 05:25:31,018 - __main__ - INFO - 📊 Model features: 31
+2025-09-14 05:25:31,018 - __main__ - INFO - 📈 Model version: 2.0.0
+2025-09-14 05:25:31,018 - __main__ - INFO - 🚀 MediPredict AI Backend initialized successfully
+2025-09-14 05:25:31,022 - __main__ - INFO - 🏥 Starting MediPredict AI Backend Server...
+2025-09-14 05:25:31,022 - __main__ - INFO - 📊 Model loaded: True
+2025-09-14 05:25:31,022 - __main__ - INFO - 🔧 Debug mode: OFF
+2025-09-14 05:25:31,032 - werkzeug - WARNING -  * Debugger is active!
+2025-09-14 05:25:31,032 - werkzeug - INFO -  * Debugger PIN: 563-826-648
+2025-09-14 05:26:06,177 - werkzeug - INFO - 172.31.69.194 - - [14/Sep/2025 05:26:06] "GET / HTTP/1.1" 200 -
+2025-09-14 05:26:07,504 - werkzeug - INFO - 172.31.69.194 - - [14/Sep/2025 05:26:07] "GET /api/health HTTP/1.1" 200 -
+2025-09-14 05:26:07,508 - werkzeug - INFO - 172.31.69.194 - - [14/Sep/2025 05:26:07] "GET /api/model/info HTTP/1.1" 200 -
+2025-09-14 05:26:54,500 - __main__ - INFO - ✅ Prediction generated: ₹52,179.53 (ID: 1)
+2025-09-14 05:26:54,500 - __main__ - ERROR - ❌ Prediction API error: Object of type float32 is not JSON serializable
+2025-09-14 05:26:54,503 - __main__ - ERROR - 📋 Traceback: Traceback (most recent call last):
+  File "/home/runner/workspace/main.py", line 554, in predict
+    return jsonify(result), 200
+           ^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type float32 is not JSON serializable
+
+2025-09-14 05:26:54,503 - werkzeug - INFO - 172.31.69.194 - - [14/Sep/2025 05:26:54] "POST /api/predict HTTP/1.1" 500 -
+2025-09-14 05:26:58,084 - __main__ - INFO - ✅ Prediction generated: ₹52,179.53 (ID: 2)
+2025-09-14 05:26:58,085 - __main__ - ERROR - ❌ Prediction API error: Object of type float32 is not JSON serializable
+2025-09-14 05:26:58,086 - __main__ - ERROR - 📋 Traceback: Traceback (most recent call last):
+  File "/home/runner/workspace/main.py", line 554, in predict
+    return jsonify(result), 200
+           ^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/nix/store/7d088dip86hlzri9sk0h78b63yfmx0a0-python3-3.11.13/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/flask/json/provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type float32 is not JSON serializable
+
+2025-09-14 05:26:58,087 - werkzeug - INFO - 172.31.69.194 - - [14/Sep/2025 05:26:58] "POST /api/predict HTTP/1.1" 500 -
+2025-09-14 05:26:58,893 - __main__ - INFO - ✅ Prediction generated: ₹52,179.53 (ID: 3)
+2025-09-14 05:26:58,893 - __main__ - ERROR - ❌ Prediction API error: Object of type float32 is not JSON serializable
+2025-09-14 05:26:58,894 - __main__ - ERROR - 📋 Traceback: Traceback (most recent call last):
+  File "/home/runner/workspace/main.py", line 554, in predict
+    return jsonify(result), 200
