@@ -1,0 +1,13 @@
+pandas
+scikit-learn
+xgboost
+flask
+joblib
+flask-caching
+flask-cors
+flask-limiter
+numpy
+flask-caching
+flask-cors
+flask-limiter
+numpy
