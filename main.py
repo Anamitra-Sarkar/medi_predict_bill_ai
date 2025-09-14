@@ -489,13 +489,13 @@ else:
 def index():
     """Serve the main HTML page"""
     try:
-        with open('medi_predict_index.html', 'r', encoding='utf-8') as f:
+        with open('templates/medi_predict_index.html', 'r', encoding='utf-8') as f:
             html_content = f.read()
         return html_content
     except FileNotFoundError:
         return jsonify({
             "error": "Frontend file not found",
-            "message": "Please ensure medi_predict_index.html is in the same directory as the backend"
+            "message": "Please ensure medi_predict_index.html is in the templates directory"
         }), 404
 
 @app.route('/api/health')
